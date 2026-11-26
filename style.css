@@ -2493,7 +2493,7 @@ input, select, textarea {
 	width: 60%;
 	height: 60%;
 	object-fit: contain;
-	vertical-align: middle;
+	
 }
 
 			.icon.alt:before {
