@@ -2479,6 +2479,10 @@ input, select, textarea {
 	justify-content: center;
 }
 
+.contact-links {
+	outline: 3px solid red;
+}
+
 .contact-links > section {
 	text-align: center;
 }
