@@ -2475,7 +2475,14 @@ input, select, textarea {
 			text-decoration: none;
 		}
 
+#IntroPage {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
 #IntroPage .content {
+	padding-top: 5rem;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
