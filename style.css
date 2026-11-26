@@ -2475,16 +2475,14 @@ input, select, textarea {
 			text-decoration: none;
 		}
 
-.contact-links {
-	justify-content: center;
+.contact-links .row {
+	display: flex !important;
+	flex-wrap: wrap;
+	justify-content: center !important;
 }
 
-.contact-links {
-	outline: 3px solid red;
-}
-
-.contact-links > section {
-	text-align: center;
+.contact-links .row > section {
+	text-align: center !important;
 }
 
 .contact-links .icon.alt.major {
