@@ -2475,7 +2475,21 @@ input, select, textarea {
 			text-decoration: none;
 		}
 
-.icon.alt.major img {
+.contact-links {
+	justify-content: center;
+}
+
+.contact-links > section {
+	text-align: center;
+}
+
+.contact-links .icon.alt.major {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.contact-links .icon.alt.major img {
 	width: 60%;
 	height: 60%;
 	object-fit: contain;
